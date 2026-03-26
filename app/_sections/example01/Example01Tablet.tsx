@@ -526,8 +526,7 @@ function FooterSection() {
 
 export default function Example01Tablet() {
   return (
-    <div className="w-full overflow-x-hidden bg-white">
-      <div className="relative mx-auto flex w-full max-w-[768px] flex-col items-center bg-white" data-name="Example 01 - Tablet" data-node-id="1973:6589">
+    <div className="relative flex w-full max-w-[768px] flex-col items-center bg-white" data-name="Example 01 - Tablet" data-node-id="1973:6589">
         <section id="hero" className="relative flex w-full max-w-[768px] shrink-0 flex-col overflow-clip bg-white" data-name="Hero 03">
           <div className="absolute inset-x-0 top-0 h-[820px]">
             <img alt="" className="absolute block size-full max-w-none" src={tabletAssets.background} />
@@ -553,12 +552,12 @@ export default function Example01Tablet() {
           <div className="relative z-10 flex w-full flex-col items-center px-[40px] pb-[64px] pt-[24px]">
             <div className="flex w-full max-w-[648px] flex-col items-center gap-[32px] text-center">
               <div className="flex w-full flex-col items-center gap-[16px] overflow-clip not-italic">
-                <p
+                <h1
                   className="w-full font-sans text-[48px] font-bold leading-[60px] tracking-[-1.2px] text-[#111827]"
                   style={{ fontFeatureSettings: "'liga' 0" }}
                 >
                   The easiest way to manage projects
-                </p>
+                </h1>
                 <p
                   className="w-full max-w-[600px] font-sans text-[18px] font-normal leading-[28px] text-[#374151]"
                   style={{ fontFeatureSettings: "'liga' 0" }}
@@ -611,7 +610,6 @@ export default function Example01Tablet() {
         <IntegrationsSection />
         <CTASection />
         <FooterSection />
-      </div>
     </div>
   );
 }
