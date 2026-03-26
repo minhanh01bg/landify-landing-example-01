@@ -15,7 +15,7 @@ type LogoProps = {
 
 export function Logo({ assets, className }: LogoProps) {
   return (
-    <div className={className || "h-[32px] overflow-clip relative w-[128px]"}>
+    <div className={`h-[32px] overflow-clip relative w-[128px] ${className ?? ""}`}>
       <div className="absolute bottom-0 left-0 right-3/4 top-0">
         <img alt="" className="absolute block max-w-none size-full" src={assets.logomark} />
       </div>
@@ -38,7 +38,7 @@ type StoreBadgeProps = {
 export function StoreBadge({ assets, store = "Google Play", className }: StoreBadgeProps) {
   const isAppStore = store === "App Store";
   return (
-    <div className={className || "h-[40px] overflow-clip relative w-[135px]"}>
+    <div className={`h-[40px] overflow-clip relative w-[135px] ${className ?? ""}`}>
       <img
         alt={store}
         className="absolute block max-w-none size-full"
@@ -76,7 +76,7 @@ type QuoteMarkProps = {
 
 export function QuoteMark({ assets, className }: QuoteMarkProps) {
   return (
-    <div className={className || "h-[26px] overflow-clip relative w-[32px]"}>
+    <div className={`h-[26px] overflow-clip relative w-[32px] ${className ?? ""}`}>
       <div className="absolute inset-[0_0.44%_0_0]">
         <img alt="" className="absolute block max-w-none size-full" src={assets.testimonialQuote} />
       </div>
