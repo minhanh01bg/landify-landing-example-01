@@ -218,20 +218,20 @@ function TestimonialCard({ brand, quote, name, title, cardClassName }: Testimoni
           <QuoteMark assets={desktopAssets} className="relative h-[13px] w-[16px] shrink-0 overflow-clip" />
           <div className="flex min-h-px min-w-px flex-[1_0_0] flex-col items-start gap-[24px] overflow-clip not-italic">
             <p
-              className="relative w-full shrink-0 font-['Inter:Regular',sans-serif] text-[18px] font-normal leading-[28px] text-[#111827]"
+              className="relative w-full shrink-0 font-sans text-[18px] font-normal leading-[28px] text-[#111827]"
               style={{ fontFeatureSettings: "'liga' 0" }}
             >
               {quote}
             </p>
             <div className="flex w-full flex-col items-start overflow-clip">
               <p
-                className="relative w-full shrink-0 font-['Inter:Bold',sans-serif] text-[18px] font-bold leading-[28px] text-[#111827]"
+                className="relative w-full shrink-0 font-sans text-[18px] font-bold leading-[28px] text-[#111827]"
                 style={{ fontFeatureSettings: "'liga' 0" }}
               >
                 {name}
               </p>
               <p
-                className="relative w-full shrink-0 font-['Inter:Regular',sans-serif] text-[14px] font-normal leading-[20px] text-[#6b7280]"
+                className="relative w-full shrink-0 font-sans text-[14px] font-normal leading-[20px] text-[#6b7280]"
                 style={{ fontFeatureSettings: "'liga' 0" }}
               >
                 {title}
@@ -246,16 +246,16 @@ function TestimonialCard({ brand, quote, name, title, cardClassName }: Testimoni
 
 function MetricsSection() {
   return (
-    <div className="relative flex w-[1440px] shrink-0 items-center gap-[32px] bg-white px-[112px] py-[80px]">
+    <div className="relative flex w-full max-w-[1440px] shrink-0 items-center gap-[32px] bg-white px-[112px] py-[80px]">
       <div className="relative flex w-[592px] shrink-0 flex-col items-start gap-[8px] overflow-clip not-italic text-[#111827]">
         <p
-          className="relative w-full shrink-0 font-['Inter:Bold',sans-serif] text-[48px] font-bold leading-[60px] tracking-[-1.2px]"
+          className="relative w-full shrink-0 font-sans text-[48px] font-bold leading-[60px] tracking-[-1.2px]"
           style={{ fontFeatureSettings: "'liga' 0" }}
         >
           Our 18 years of achievements
         </p>
         <p
-          className="relative w-full shrink-0 font-['Inter:Regular',sans-serif] text-[18px] font-normal leading-[28px]"
+          className="relative w-full shrink-0 font-sans text-[18px] font-normal leading-[28px]"
           style={{ fontFeatureSettings: "'liga' 0" }}
         >
           With our super powers we have reached this
@@ -269,13 +269,13 @@ function MetricsSection() {
                 <div className="relative flex shrink-0 items-center p-[8px]">{metric.icon}</div>
                 <div className="relative flex min-h-px min-w-px flex-[1_0_0] flex-col items-start overflow-clip not-italic text-[#111827]">
                   <p
-                    className="relative w-full shrink-0 font-['Inter:Bold',sans-serif] text-[36px] font-bold leading-[45px] tracking-[-0.9px]"
+                    className="relative w-full shrink-0 font-sans text-[36px] font-bold leading-[45px] tracking-[-0.9px]"
                     style={{ fontFeatureSettings: "'liga' 0" }}
                   >
                     {metric.value}
                   </p>
                   <p
-                    className="relative w-full shrink-0 font-['Inter:Regular',sans-serif] text-[16px] font-normal leading-[24px]"
+                    className="relative w-full shrink-0 font-sans text-[16px] font-normal leading-[24px]"
                     style={{ fontFeatureSettings: "'liga' 0" }}
                   >
                     {metric.label}
@@ -296,13 +296,13 @@ function FeatureCard({ feature }: { feature: Feature }) {
       <div className="relative flex shrink-0 items-center justify-center p-[8px]">{feature.icon}</div>
       <div className="relative flex w-full shrink-0 flex-col items-center gap-[8px] overflow-clip text-center not-italic text-[#111827]">
         <p
-          className="relative w-full shrink-0 font-['Inter:Bold',sans-serif] text-[24px] font-bold leading-[32px]"
+          className="relative w-full shrink-0 font-sans text-[24px] font-bold leading-[32px]"
           style={{ fontFeatureSettings: "'liga' 0" }}
         >
           {feature.title}
         </p>
         <p
-          className="relative w-full shrink-0 font-['Inter:Regular',sans-serif] text-[16px] font-normal leading-[26px] text-[#374151]"
+          className="relative w-full shrink-0 font-sans text-[16px] font-normal leading-[26px] text-[#374151]"
           style={{ fontFeatureSettings: "'liga' 0" }}
         >
           {feature.description}
@@ -314,16 +314,16 @@ function FeatureCard({ feature }: { feature: Feature }) {
 
 function FeaturesSection() {
   return (
-    <div className="relative flex w-[1440px] shrink-0 flex-col items-center gap-[64px] bg-white px-[112px] py-[96px]">
+    <div className="relative flex w-full max-w-[1440px] shrink-0 flex-col items-center gap-[64px] bg-white px-[112px] py-[96px]">
       <div className="relative flex w-[800px] shrink-0 flex-col items-center gap-[8px] overflow-clip text-center not-italic text-[#111827]">
         <p
-          className="relative w-full shrink-0 font-['Inter:Bold',sans-serif] text-[48px] font-bold leading-[60px] tracking-[-1.2px]"
+          className="relative w-full shrink-0 font-sans text-[48px] font-bold leading-[60px] tracking-[-1.2px]"
           style={{ fontFeatureSettings: "'liga' 0" }}
         >
           Tailor-made features
         </p>
         <p
-          className="relative w-full shrink-0 font-['Inter:Regular',sans-serif] text-[18px] font-normal leading-[28px] text-[#374151]"
+          className="relative w-full shrink-0 font-sans text-[18px] font-normal leading-[28px] text-[#374151]"
           style={{ fontFeatureSettings: "'liga' 0" }}
         >
           Lorem ipsum is common placeholder text used to demonstrate the graphic elements of a document or visual presentation.
@@ -344,7 +344,7 @@ function FeaturesSection() {
 
 function LogoCloudsSection() {
   return (
-    <div className="relative flex w-[1440px] shrink-0 flex-col items-start bg-white px-[112px] py-[16px]">
+    <div className="relative flex w-full max-w-[1440px] shrink-0 flex-col items-start bg-white px-[112px] py-[16px]">
       <div className="relative h-px w-[1216px] shrink-0">
         <img alt="" className="absolute block size-full max-w-none" src={desktopAssets.line} />
       </div>
@@ -367,7 +367,7 @@ function LogoCloudsSection() {
 
 function TestimonialSection() {
   return (
-    <div className="relative h-[892px] w-[1440px] shrink-0 overflow-clip bg-[#d5fafc]">
+    <div className="relative h-[892px] w-full max-w-[1440px] shrink-0 overflow-clip bg-[#d5fafc]">
       <div className="absolute left-[112px] top-[64px] h-[116px] w-[142px] overflow-clip opacity-30">
         <div className="absolute inset-[0_0.44%_0_0]">
           <img alt="" className="absolute block size-full max-w-none" src={desktopAssets.quoteMark} />
@@ -375,13 +375,13 @@ function TestimonialSection() {
       </div>
       <div className="absolute left-[calc(8.33%+96px)] top-[120px] flex w-[488px] flex-col items-start gap-[8px] overflow-clip not-italic text-[#111827]">
         <p
-          className="relative w-full shrink-0 font-['Inter:Bold',sans-serif] text-[48px] font-bold leading-[60px] tracking-[-1.2px]"
+          className="relative w-full shrink-0 font-sans text-[48px] font-bold leading-[60px] tracking-[-1.2px]"
           style={{ fontFeatureSettings: "'liga' 0" }}
         >
           Real Stories from Real Customers
         </p>
         <p
-          className="relative w-full shrink-0 font-['Inter:Regular',sans-serif] text-[18px] font-normal leading-[28px]"
+          className="relative w-full shrink-0 font-sans text-[18px] font-normal leading-[28px]"
           style={{ fontFeatureSettings: "'liga' 0" }}
         >
           Get inspired by these stories.
@@ -408,20 +408,20 @@ function IntegrationsSection() {
   ];
 
   return (
-    <div className="relative flex w-[1440px] shrink-0 flex-col items-start overflow-clip bg-white px-[112px] py-[80px]">
+    <div className="relative flex w-full max-w-[1440px] shrink-0 flex-col items-start overflow-clip bg-white px-[112px] py-[80px]">
       <div className="relative h-px w-[1216px] shrink-0">
         <img alt="" className="absolute block size-full max-w-none" src={desktopAssets.line} />
       </div>
       <div className="relative flex shrink-0 items-start gap-[32px]">
         <div className="relative flex w-[488px] shrink-0 flex-col items-start gap-[8px] overflow-clip py-[40px] not-italic text-[#111827]">
           <p
-            className="relative w-full shrink-0 font-['Inter:Bold',sans-serif] text-[48px] font-bold leading-[60px] tracking-[-1.2px]"
+            className="relative w-full shrink-0 font-sans text-[48px] font-bold leading-[60px] tracking-[-1.2px]"
             style={{ fontFeatureSettings: "'liga' 0" }}
           >
             Easy integrations with 170+ tools
           </p>
           <p
-            className="relative w-full shrink-0 font-['Inter:Regular',sans-serif] text-[18px] font-normal leading-[28px]"
+            className="relative w-full shrink-0 font-sans text-[18px] font-normal leading-[28px]"
             style={{ fontFeatureSettings: "'liga' 0" }}
           >
             Connect Landify with your favourite tools that you use daily and keep things on track.
@@ -461,17 +461,17 @@ function IntegrationsSection() {
 
 function CTASection() {
   return (
-    <div className="relative flex w-[1440px] shrink-0 items-center gap-[32px] overflow-clip bg-[#1db5be] px-[112px]">
+    <div className="relative flex w-full max-w-[1440px] shrink-0 items-center gap-[32px] overflow-clip bg-[#1db5be] px-[112px]">
       <div className="relative flex shrink-0 flex-col items-start gap-[48px] overflow-clip">
         <div className="relative flex w-[592px] shrink-0 flex-col items-start gap-[8px] overflow-clip not-italic text-[#111827]">
           <p
-            className="relative w-full shrink-0 font-['Inter:Bold',sans-serif] text-[48px] font-bold leading-[60px] tracking-[-1.2px]"
+            className="relative w-full shrink-0 font-sans text-[48px] font-bold leading-[60px] tracking-[-1.2px]"
             style={{ fontFeatureSettings: "'liga' 0" }}
           >
             Manage all projects from your mobile
           </p>
           <p
-            className="relative w-full shrink-0 font-['Inter:Regular',sans-serif] text-[18px] font-normal leading-[28px]"
+            className="relative w-full shrink-0 font-sans text-[18px] font-normal leading-[28px]"
             style={{ fontFeatureSettings: "'liga' 0" }}
           >
             Download the app to manage your projects, keep track of the progress and complete tasks without procastinating. Stay on track and complete on time!
@@ -479,7 +479,7 @@ function CTASection() {
         </div>
         <div className="relative flex shrink-0 flex-col items-start gap-[8px] overflow-clip">
           <p
-            className="relative shrink-0 whitespace-nowrap font-['Inter:Medium',sans-serif] text-[18px] font-medium leading-[28px] text-[#111827]"
+            className="relative shrink-0 whitespace-nowrap font-sans text-[18px] font-medium leading-[28px] text-[#111827]"
             style={{ fontFeatureSettings: "'liga' 0" }}
           >
             Get the App
@@ -513,27 +513,27 @@ function CTASection() {
 
 function FooterSection() {
   return (
-    <div className="relative flex w-[1440px] shrink-0 items-start justify-between bg-black px-[112px] py-[64px]">
+    <div className="relative flex w-full max-w-[1440px] shrink-0 items-start justify-between bg-black px-[112px] py-[64px]">
       <div className="relative flex shrink-0 flex-col items-start gap-[24px] overflow-clip">
         <img alt="Landify logomark" className="relative size-[32px] shrink-0" src={desktopAssets.logomark} />
-        <div className="relative flex shrink-0 flex-col items-start gap-[12px] overflow-clip whitespace-nowrap font-['Inter:Regular',sans-serif] text-[16px] font-normal leading-[24px] text-white not-italic">
+        <div className="relative flex shrink-0 flex-col items-start gap-[12px] overflow-clip whitespace-nowrap font-sans text-[16px] font-normal leading-[24px] text-white not-italic">
           <div className="relative flex shrink-0 items-center gap-[24px] overflow-clip">
             {footerRowOne.map((item) => (
-              <p key={item} className="relative shrink-0" style={{ fontFeatureSettings: "'liga' 0" }}>
+              <a key={item} href="#" className="relative shrink-0" style={{ fontFeatureSettings: "'liga' 0" }}>
                 {item}
-              </p>
+              </a>
             ))}
           </div>
           <div className="relative flex shrink-0 items-center gap-[24px] overflow-clip">
             {footerRowTwo.map((item) => (
-              <p key={item} className="relative shrink-0" style={{ fontFeatureSettings: "'liga' 0" }}>
+              <a key={item} href="#" className="relative shrink-0" style={{ fontFeatureSettings: "'liga' 0" }}>
                 {item}
-              </p>
+              </a>
             ))}
           </div>
         </div>
         <p
-          className="relative shrink-0 whitespace-nowrap font-['Inter:Regular',sans-serif] text-[14px] font-normal leading-[20px] text-[#d1d5db] not-italic"
+          className="relative shrink-0 whitespace-nowrap font-sans text-[14px] font-normal leading-[20px] text-[#d1d5db] not-italic"
           style={{ fontFeatureSettings: "'liga' 0" }}
         >
           © 2021 Landify UI Kit. All rights reserved
@@ -541,7 +541,7 @@ function FooterSection() {
       </div>
       <div className="relative flex w-[176px] shrink-0 flex-col items-start gap-[16px] overflow-clip">
         <p
-          className="relative min-w-full shrink-0 font-['Inter:Medium',sans-serif] text-[18px] font-medium leading-[28px] text-[#d1d5db] not-italic"
+          className="relative min-w-full shrink-0 font-sans text-[18px] font-medium leading-[28px] text-[#d1d5db] not-italic"
           style={{ fontFeatureSettings: "'liga' 0" }}
         >
           Get the App
@@ -555,95 +555,95 @@ function FooterSection() {
 
 export default function Example01Desktop() {
   return (
-    <div className="relative flex size-full flex-col items-center bg-white" data-name="Example 01 - Desktop" data-node-id="1973:6580">
-      <div className="relative h-[866px] w-[1440px] shrink-0 overflow-clip bg-white" data-name="Hero 03" data-node-id="1973:6581">
-        <div className="absolute left-0 top-0 h-[866px] w-[1440px]">
-          <img alt="" className="absolute block size-full max-w-none" src={desktopAssets.background} />
-        </div>
-        <div className="absolute left-[112px] top-[152px] flex items-start gap-[32px]">
-          <div className="relative flex w-[696px] shrink-0 flex-col items-start gap-[32px] overflow-clip pr-[48px] pt-[96px]">
-            <div className="relative flex w-full shrink-0 flex-col items-start gap-[16px] overflow-clip not-italic">
-              <p
-                className="relative w-full shrink-0 font-['Inter:Bold',sans-serif] text-[60px] font-bold leading-[72px] tracking-[-1.5px] text-[#111827]"
-                style={{ fontFeatureSettings: "'liga' 0" }}
-              >
-                The easiest way to manage projects
-              </p>
-              <p
-                className="relative w-full shrink-0 font-['Inter:Regular',sans-serif] text-[18px] font-normal leading-[28px] text-[#374151]"
-                style={{ fontFeatureSettings: "'liga' 0" }}
-              >
-                From the small stuff to the big picture, organizes the work so teams know what to do, why it matters, and how to get it done.
-              </p>
-            </div>
-            <div className="relative flex shrink-0 items-center gap-[16px]">
-              <div className="relative flex shrink-0 items-center justify-center rounded-[8px] bg-[#7c3aed]">
-                <div className="relative flex shrink-0 items-center justify-center rounded-[8px] px-[24px] py-[16px]">
-                  <p
-                    className="relative shrink-0 whitespace-nowrap text-center font-['Inter:Semi_Bold',sans-serif] text-[16px] font-semibold leading-[24px] text-white not-italic"
+    <div className="w-full overflow-x-hidden bg-white">
+      <div className="relative mx-auto flex w-full max-w-[1440px] flex-col items-center bg-white" data-name="Example 01 - Desktop" data-node-id="1973:6580">
+        <div className="relative h-[866px] w-full max-w-[1440px] shrink-0 overflow-clip bg-white" data-name="Hero 03" data-node-id="1973:6581">
+          <div className="absolute left-0 top-0 h-[866px] w-full">
+            <img alt="" className="absolute block size-full max-w-none" src={desktopAssets.background} />
+          </div>
+          <div className="absolute left-[112px] top-[152px] flex items-start gap-[32px]">
+            <div className="relative flex w-[696px] shrink-0 flex-col items-start gap-[32px] overflow-clip pr-[48px] pt-[96px]">
+              <div className="relative flex w-full shrink-0 flex-col items-start gap-[16px] overflow-clip not-italic">
+                <p
+                  className="relative w-full shrink-0 font-sans text-[60px] font-bold leading-[72px] tracking-[-1.5px] text-[#111827]"
+                  style={{ fontFeatureSettings: "'liga' 0" }}
+                >
+                  The easiest way to manage projects
+                </p>
+                <p
+                  className="relative w-full shrink-0 font-sans text-[18px] font-normal leading-[28px] text-[#374151]"
+                  style={{ fontFeatureSettings: "'liga' 0" }}
+                >
+                  From the small stuff to the big picture, organizes the work so teams know what to do, why it matters, and how to get it done.
+                </p>
+              </div>
+              <div className="relative flex shrink-0 items-center gap-[16px]">
+                <a href="#" className="relative flex shrink-0 items-center justify-center rounded-[8px] bg-[#7c3aed]">
+                  <span
+                    className="relative flex shrink-0 items-center justify-center rounded-[8px] px-[24px] py-[16px] text-center font-sans text-[16px] font-semibold leading-[24px] text-white not-italic whitespace-nowrap"
                     style={{ fontFeatureSettings: "'liga' 0" }}
                   >
                     Get Started
-                  </p>
-                </div>
+                  </span>
+                </a>
+                <button type="button" className="relative flex shrink-0 items-center justify-center rounded-[8px]">
+                  <span className="relative flex shrink-0 items-center justify-center gap-[8px] rounded-[8px] px-[24px] py-[16px]">
+                    <span className="relative size-[24px] shrink-0">
+                      <span className="absolute inset-[8.33%]">
+                        <span className="absolute inset-[-5%]">
+                          <img alt="" className="block size-full max-w-none" src={desktopAssets.icon} />
+                        </span>
+                      </span>
+                    </span>
+                    <span
+                      className="relative shrink-0 whitespace-nowrap text-center font-sans text-[16px] font-semibold leading-[24px] text-[#7c3aed] not-italic"
+                      style={{ fontFeatureSettings: "'liga' 0" }}
+                    >
+                      Watch Video
+                    </span>
+                  </span>
+                </button>
               </div>
-              <div className="relative flex shrink-0 items-center justify-center rounded-[8px]">
-                <div className="relative flex shrink-0 items-center justify-center gap-[8px] rounded-[8px] px-[24px] py-[16px]">
-                  <div className="relative size-[24px] shrink-0">
-                    <div className="absolute inset-[8.33%]">
-                      <div className="absolute inset-[-5%]">
-                        <img alt="" className="block size-full max-w-none" src={desktopAssets.icon} />
-                      </div>
-                    </div>
-                  </div>
-                  <p
-                    className="relative shrink-0 whitespace-nowrap text-center font-['Inter:Semi_Bold',sans-serif] text-[16px] font-semibold leading-[24px] text-[#7c3aed] not-italic"
-                    style={{ fontFeatureSettings: "'liga' 0" }}
-                  >
-                    Watch Video
-                  </p>
+            </div>
+            <div className="relative h-[640px] w-[488px] shrink-0">
+              <div className="absolute left-[84px] top-0 h-[640px] w-[320px] shadow-[0px_24px_48px_0px_rgba(17,24,39,0.25)]">
+                <div className="absolute inset-[3.02%_6.28%_2.56%_6.51%]">
+                  <img alt="" className="absolute inset-0 size-full max-w-none object-cover pointer-events-none" src={desktopAssets.screen} />
                 </div>
+                <img alt="" className="absolute inset-0 size-full max-w-none object-cover pointer-events-none" src={desktopAssets.mobile} />
               </div>
             </div>
           </div>
-          <div className="relative h-[640px] w-[488px] shrink-0">
-            <div className="absolute left-[84px] top-0 h-[640px] w-[320px] shadow-[0px_24px_48px_0px_rgba(17,24,39,0.25)]">
-              <div className="absolute inset-[3.02%_6.28%_2.56%_6.51%]">
-                <img alt="" className="absolute inset-0 size-full max-w-none object-cover pointer-events-none" src={desktopAssets.screen} />
-              </div>
-              <img alt="" className="absolute inset-0 size-full max-w-none object-cover pointer-events-none" src={desktopAssets.mobile} />
-            </div>
-          </div>
-        </div>
-        <div className="absolute left-0 top-0 h-[80px] w-[1440px]">
-          <div className="absolute left-[112px] top-1/2 flex -translate-y-1/2 items-center gap-[32px] overflow-clip">
-            <Logo assets={desktopAssets} className="relative h-[32px] w-[128px] shrink-0 overflow-clip" />
-            <div className="relative flex shrink-0 items-center gap-[8px] overflow-clip">
-              {navItems.map((item) => (
-                <div key={item} className="relative flex shrink-0 items-center px-[8px] py-[4px]">
-                  <p
-                    className="relative shrink-0 whitespace-nowrap font-['Inter:Semi_Bold',sans-serif] text-[14px] font-semibold leading-[20px] text-[#111827] not-italic"
+          <div className="absolute left-0 top-0 h-[80px] w-full">
+            <div className="absolute left-[112px] top-1/2 flex -translate-y-1/2 items-center gap-[32px] overflow-clip">
+              <Logo assets={desktopAssets} className="relative h-[32px] w-[128px] shrink-0 overflow-clip" />
+              <div className="relative flex shrink-0 items-center gap-[8px] overflow-clip">
+                {navItems.map((item) => (
+                  <a
+                    key={item}
+                    href="#"
+                    className="relative flex shrink-0 items-center px-[8px] py-[4px] font-sans text-[14px] font-semibold leading-[20px] text-[#111827] not-italic whitespace-nowrap"
                     style={{ fontFeatureSettings: "'liga' 0" }}
                   >
                     {item}
-                  </p>
-                </div>
-              ))}
+                  </a>
+                ))}
+              </div>
+            </div>
+            <div className="absolute right-[112px] top-1/2 flex -translate-y-1/2 items-center gap-[12px] overflow-clip">
+              <StoreBadge assets={desktopAssets} className="relative h-[40px] w-[135px] shrink-0 overflow-clip" />
+              <StoreBadge assets={desktopAssets} className="relative h-[40px] w-[135px] shrink-0 overflow-clip" store="App Store" />
             </div>
           </div>
-          <div className="absolute right-[112px] top-1/2 flex -translate-y-1/2 items-center gap-[12px] overflow-clip">
-            <StoreBadge assets={desktopAssets} className="relative h-[40px] w-[135px] shrink-0 overflow-clip" />
-            <StoreBadge assets={desktopAssets} className="relative h-[40px] w-[135px] shrink-0 overflow-clip" store="App Store" />
-          </div>
         </div>
+        <LogoCloudsSection />
+        <FeaturesSection />
+        <TestimonialSection />
+        <MetricsSection />
+        <IntegrationsSection />
+        <CTASection />
+        <FooterSection />
       </div>
-      <LogoCloudsSection />
-      <FeaturesSection />
-      <TestimonialSection />
-      <MetricsSection />
-      <IntegrationsSection />
-      <CTASection />
-      <FooterSection />
     </div>
   );
 }
