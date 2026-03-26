@@ -287,12 +287,12 @@ function FeaturesSection() {
   return (
     <section id="features" className="flex w-full max-w-[768px] shrink-0 flex-col items-center gap-[48px] bg-white px-[40px] py-[72px]">
       <div className="flex w-full max-w-[632px] flex-col items-center gap-[8px] text-center not-italic text-[#111827]">
-        <p
+        <h2
           className="w-full font-sans text-[36px] font-bold leading-[45px] tracking-[-0.9px]"
           style={{ fontFeatureSettings: "'liga' 0" }}
         >
           Tailor-made features
-        </p>
+        </h2>
         <p
           className="w-full font-sans text-[18px] font-normal leading-[28px] text-[#374151]"
           style={{ fontFeatureSettings: "'liga' 0" }}
@@ -316,12 +316,12 @@ function TestimonialSection() {
         <img alt="" className="absolute block size-full max-w-none" src={tabletAssets.quoteMark} />
       </div>
       <div className="relative z-10 flex w-full max-w-[520px] flex-col items-start gap-[8px] not-italic text-[#111827]">
-        <p
+        <h2
           className="w-full font-sans text-[36px] font-bold leading-[45px] tracking-[-0.9px]"
           style={{ fontFeatureSettings: "'liga' 0" }}
         >
           Real Stories from Real Customers
-        </p>
+        </h2>
         <p className="font-sans text-[18px] font-normal leading-[28px]" style={{ fontFeatureSettings: "'liga' 0" }}>
           Get inspired by these stories.
         </p>
@@ -345,12 +345,12 @@ function MetricsSection() {
   return (
     <section id="pricing" className="flex w-full max-w-[768px] shrink-0 flex-col gap-[40px] bg-white px-[40px] py-[72px]">
       <div className="flex w-full max-w-[420px] flex-col items-start gap-[8px] not-italic text-[#111827]">
-        <p
+        <h2
           className="w-full font-sans text-[36px] font-bold leading-[45px] tracking-[-0.9px]"
           style={{ fontFeatureSettings: "'liga' 0" }}
         >
           Our 18 years of achievements
-        </p>
+        </h2>
         <p className="font-sans text-[18px] font-normal leading-[28px]" style={{ fontFeatureSettings: "'liga' 0" }}>
           With our super powers we have reached this
         </p>
@@ -398,12 +398,12 @@ function IntegrationsSection() {
       </div>
       <div className="flex w-full flex-col items-center gap-[40px] py-[48px]">
         <div className="flex w-full max-w-[600px] flex-col items-center gap-[8px] text-center not-italic text-[#111827]">
-          <p
+          <h2
             className="w-full font-sans text-[36px] font-bold leading-[45px] tracking-[-0.9px]"
             style={{ fontFeatureSettings: "'liga' 0" }}
           >
             Easy integrations with 170+ tools
-          </p>
+          </h2>
           <p
             className="w-full font-sans text-[18px] font-normal leading-[28px]"
             style={{ fontFeatureSettings: "'liga' 0" }}
@@ -434,12 +434,12 @@ function CTASection() {
     <section id="cta" className="flex w-full max-w-[768px] shrink-0 flex-col overflow-clip bg-[#1db5be] px-[40px] pt-[64px]">
       <div className="flex w-full flex-col items-start gap-[40px]">
         <div className="flex w-full max-w-[560px] flex-col items-start gap-[8px] not-italic text-[#111827]">
-          <p
+          <h2
             className="w-full font-sans text-[36px] font-bold leading-[45px] tracking-[-0.9px]"
             style={{ fontFeatureSettings: "'liga' 0" }}
           >
             Manage all projects from your mobile
-          </p>
+          </h2>
           <p
             className="w-full font-sans text-[18px] font-normal leading-[28px]"
             style={{ fontFeatureSettings: "'liga' 0" }}
@@ -511,12 +511,12 @@ function FooterSection() {
         </p>
       </div>
       <div className="flex w-[176px] shrink-0 flex-col items-start gap-[16px] overflow-clip">
-        <p
+        <h2
           className="min-w-full font-sans text-[18px] font-medium leading-[28px] text-[#d1d5db] not-italic"
           style={{ fontFeatureSettings: "'liga' 0" }}
         >
           Get the App
-        </p>
+        </h2>
         <StoreBadge assets={tabletAssets} className="relative h-[40px] w-[135px] shrink-0 overflow-clip" store="App Store" />
         <StoreBadge assets={tabletAssets} className="relative h-[40px] w-[135px] shrink-0 overflow-clip" />
       </div>
