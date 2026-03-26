@@ -24,10 +24,10 @@ type Testimonial = {
 };
 
 const navItems = [
-  { label: "Features", href: "/features" },
-  { label: "Pricing", href: "/pricing" },
-  { label: "Careers", href: "/careers" },
-  { label: "Help", href: "/help" },
+  { label: "Features", href: "#features" },
+  { label: "Pricing", href: "#pricing" },
+  { label: "Careers", href: "#integrations" },
+  { label: "Help", href: "#footer" },
 ];
 
 const featureDescription =
@@ -182,16 +182,16 @@ const testimonials: Testimonial[] = [
 ];
 
 const footerRowOne = [
-  { label: "Download Now", href: "/download" },
-  { label: "License", href: "/license" },
+  { label: "Download Now", href: "#cta" },
+  { label: "License", href: "#footer" },
 ];
 const footerRowTwo = [
-  { label: "About", href: "/about" },
-  { label: "Features", href: "/features" },
-  { label: "Pricing", href: "/pricing" },
-  { label: "News", href: "/news" },
-  { label: "Help", href: "/help" },
-  { label: "Contact", href: "/contact" },
+  { label: "About", href: "#hero" },
+  { label: "Features", href: "#features" },
+  { label: "Pricing", href: "#pricing" },
+  { label: "News", href: "#testimonials" },
+  { label: "Help", href: "#footer" },
+  { label: "Contact", href: "#footer" },
 ];
 
 function BrandLogo({ brand, className }: { brand: Testimonial["brand"]; className?: string }) {
@@ -261,7 +261,7 @@ function TestimonialCard({ brand, quote, name, title, cardClassName }: Testimoni
 
 function MetricsSection() {
   return (
-    <div className="relative flex w-full max-w-[1440px] shrink-0 items-center gap-[32px] bg-white px-[112px] py-[80px]">
+    <div id="pricing" className="relative flex w-full max-w-[1440px] shrink-0 items-center gap-[32px] bg-white px-[112px] py-[80px]">
       <div className="relative flex w-[592px] shrink-0 flex-col items-start gap-[8px] overflow-clip not-italic text-[#111827]">
         <p
           className="relative w-full shrink-0 font-sans text-[48px] font-bold leading-[60px] tracking-[-1.2px]"
@@ -329,7 +329,7 @@ function FeatureCard({ feature }: { feature: Feature }) {
 
 function FeaturesSection() {
   return (
-    <div className="relative flex w-full max-w-[1440px] shrink-0 flex-col items-center gap-[64px] bg-white px-[112px] py-[96px]">
+    <div id="features" className="relative flex w-full max-w-[1440px] shrink-0 flex-col items-center gap-[64px] bg-white px-[112px] py-[96px]">
       <div className="relative flex w-[800px] shrink-0 flex-col items-center gap-[8px] overflow-clip text-center not-italic text-[#111827]">
         <p
           className="relative w-full shrink-0 font-sans text-[48px] font-bold leading-[60px] tracking-[-1.2px]"
@@ -382,7 +382,7 @@ function LogoCloudsSection() {
 
 function TestimonialSection() {
   return (
-    <div className="relative h-[892px] w-full max-w-[1440px] shrink-0 overflow-clip bg-[#d5fafc]">
+    <div id="testimonials" className="relative h-[892px] w-full max-w-[1440px] shrink-0 overflow-clip bg-[#d5fafc]">
       <div className="absolute left-[112px] top-[64px] h-[116px] w-[142px] overflow-clip opacity-30">
         <div className="absolute inset-[0_0.44%_0_0]">
           <img alt="" className="absolute block size-full max-w-none" src={desktopAssets.quoteMark} />
@@ -423,7 +423,7 @@ function IntegrationsSection() {
   ];
 
   return (
-    <div className="relative flex w-full max-w-[1440px] shrink-0 flex-col items-start overflow-clip bg-white px-[112px] py-[80px]">
+    <div id="integrations" className="relative flex w-full max-w-[1440px] shrink-0 flex-col items-start overflow-clip bg-white px-[112px] py-[80px]">
       <div className="relative h-px w-[1216px] shrink-0">
         <img alt="" className="absolute block size-full max-w-none" src={desktopAssets.line} />
       </div>
@@ -476,7 +476,7 @@ function IntegrationsSection() {
 
 function CTASection() {
   return (
-    <div className="relative flex w-full max-w-[1440px] shrink-0 items-center gap-[32px] overflow-clip bg-[#1db5be] px-[112px]">
+    <div id="cta" className="relative flex w-full max-w-[1440px] shrink-0 items-center gap-[32px] overflow-clip bg-[#1db5be] px-[112px]">
       <div className="relative flex shrink-0 flex-col items-start gap-[48px] overflow-clip">
         <div className="relative flex w-[592px] shrink-0 flex-col items-start gap-[8px] overflow-clip not-italic text-[#111827]">
           <p
@@ -528,7 +528,7 @@ function CTASection() {
 
 function FooterSection() {
   return (
-    <div className="relative flex w-full max-w-[1440px] shrink-0 items-start justify-between bg-black px-[112px] py-[64px]">
+    <div id="footer" className="relative flex w-full max-w-[1440px] shrink-0 items-start justify-between bg-black px-[112px] py-[64px]">
       <div className="relative flex shrink-0 flex-col items-start gap-[24px] overflow-clip">
         <img alt="Landify logomark" className="relative size-[32px] shrink-0" src={desktopAssets.logomark} />
         <div className="relative flex shrink-0 flex-col items-start gap-[12px] overflow-clip whitespace-nowrap font-sans text-[16px] font-normal leading-[24px] text-white not-italic">
@@ -572,7 +572,7 @@ export default function Example01Desktop() {
   return (
     <div className="w-full overflow-x-hidden bg-white">
       <div className="relative mx-auto flex w-full max-w-[1440px] flex-col items-center bg-white" data-name="Example 01 - Desktop" data-node-id="1973:6580">
-        <div className="relative h-[866px] w-full max-w-[1440px] shrink-0 overflow-clip bg-white" data-name="Hero 03" data-node-id="1973:6581">
+        <div id="hero" className="relative h-[866px] w-full max-w-[1440px] shrink-0 overflow-clip bg-white" data-name="Hero 03" data-node-id="1973:6581">
           <div className="absolute left-0 top-0 h-[866px] w-full">
             <img alt="" className="absolute block size-full max-w-none" src={desktopAssets.background} />
           </div>
@@ -593,7 +593,7 @@ export default function Example01Desktop() {
                 </p>
               </div>
               <div className="relative flex shrink-0 items-center gap-[16px]">
-                <a href="/get-started" className="relative flex shrink-0 items-center justify-center rounded-[8px] bg-[#7c3aed]">
+                <a href="#cta" className="relative flex shrink-0 items-center justify-center rounded-[8px] bg-[#7c3aed]">
                   <span
                     className="relative flex shrink-0 items-center justify-center rounded-[8px] px-[24px] py-[16px] text-center font-sans text-[16px] font-semibold leading-[24px] text-white not-italic whitespace-nowrap"
                     style={{ fontFeatureSettings: "'liga' 0" }}
