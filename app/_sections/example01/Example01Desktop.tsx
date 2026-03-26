@@ -310,12 +310,12 @@ function FeatureCard({ feature }: { feature: Feature }) {
     <div className="relative flex w-[384px] shrink-0 flex-col items-center gap-[24px] overflow-clip">
       <div className="relative flex shrink-0 items-center justify-center p-[8px]">{feature.icon}</div>
       <div className="relative flex w-full shrink-0 flex-col items-center gap-[8px] overflow-clip text-center not-italic text-[#111827]">
-        <p
+        <h3
           className="relative w-full shrink-0 font-sans text-[24px] font-bold leading-[32px]"
           style={{ fontFeatureSettings: "'liga' 0" }}
         >
           {feature.title}
-        </p>
+        </h3>
         <p
           className="relative w-full shrink-0 font-sans text-[16px] font-normal leading-[26px] text-[#374151]"
           style={{ fontFeatureSettings: "'liga' 0" }}
@@ -601,7 +601,7 @@ export default function Example01Desktop() {
                     Get Started
                   </span>
                 </a>
-                <button type="button" className="relative flex shrink-0 items-center justify-center rounded-[8px]">
+                <a href="#cta" className="relative flex shrink-0 items-center justify-center rounded-[8px]">
                   <span className="relative flex shrink-0 items-center justify-center gap-[8px] rounded-[8px] px-[24px] py-[16px]">
                     <span className="relative size-[24px] shrink-0">
                       <span className="absolute inset-[8.33%]">
@@ -617,7 +617,7 @@ export default function Example01Desktop() {
                       Watch Video
                     </span>
                   </span>
-                </button>
+                </a>
               </div>
             </div>
             <div className="relative h-[640px] w-[488px] shrink-0">
