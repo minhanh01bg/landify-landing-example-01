@@ -23,7 +23,12 @@ type Testimonial = {
   cardClassName: string;
 };
 
-const navItems = ["Features", "Pricing", "Careers", "Help"];
+const navItems = [
+  { label: "Features", href: "/features" },
+  { label: "Pricing", href: "/pricing" },
+  { label: "Careers", href: "/careers" },
+  { label: "Help", href: "/help" },
+];
 
 const featureDescription =
   "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed erat nibh tristique ipsum.";
@@ -176,8 +181,18 @@ const testimonials: Testimonial[] = [
   },
 ];
 
-const footerRowOne = ["Download Now", "License"];
-const footerRowTwo = ["About", "Features", "Pricing", "News", "Help", "Contact"];
+const footerRowOne = [
+  { label: "Download Now", href: "/download" },
+  { label: "License", href: "/license" },
+];
+const footerRowTwo = [
+  { label: "About", href: "/about" },
+  { label: "Features", href: "/features" },
+  { label: "Pricing", href: "/pricing" },
+  { label: "News", href: "/news" },
+  { label: "Help", href: "/help" },
+  { label: "Contact", href: "/contact" },
+];
 
 function BrandLogo({ brand, className }: { brand: Testimonial["brand"]; className?: string }) {
   if (brand === "Hubspot") {
@@ -519,15 +534,15 @@ function FooterSection() {
         <div className="relative flex shrink-0 flex-col items-start gap-[12px] overflow-clip whitespace-nowrap font-sans text-[16px] font-normal leading-[24px] text-white not-italic">
           <div className="relative flex shrink-0 items-center gap-[24px] overflow-clip">
             {footerRowOne.map((item) => (
-              <a key={item} href="#" className="relative shrink-0" style={{ fontFeatureSettings: "'liga' 0" }}>
-                {item}
+              <a key={item.label} href={item.href} className="relative shrink-0" style={{ fontFeatureSettings: "'liga' 0" }}>
+                {item.label}
               </a>
             ))}
           </div>
           <div className="relative flex shrink-0 items-center gap-[24px] overflow-clip">
             {footerRowTwo.map((item) => (
-              <a key={item} href="#" className="relative shrink-0" style={{ fontFeatureSettings: "'liga' 0" }}>
-                {item}
+              <a key={item.label} href={item.href} className="relative shrink-0" style={{ fontFeatureSettings: "'liga' 0" }}>
+                {item.label}
               </a>
             ))}
           </div>
@@ -578,7 +593,7 @@ export default function Example01Desktop() {
                 </p>
               </div>
               <div className="relative flex shrink-0 items-center gap-[16px]">
-                <a href="#" className="relative flex shrink-0 items-center justify-center rounded-[8px] bg-[#7c3aed]">
+                <a href="/get-started" className="relative flex shrink-0 items-center justify-center rounded-[8px] bg-[#7c3aed]">
                   <span
                     className="relative flex shrink-0 items-center justify-center rounded-[8px] px-[24px] py-[16px] text-center font-sans text-[16px] font-semibold leading-[24px] text-white not-italic whitespace-nowrap"
                     style={{ fontFeatureSettings: "'liga' 0" }}
@@ -620,12 +635,12 @@ export default function Example01Desktop() {
               <div className="relative flex shrink-0 items-center gap-[8px] overflow-clip">
                 {navItems.map((item) => (
                   <a
-                    key={item}
-                    href="#"
+                    key={item.label}
+                    href={item.href}
                     className="relative flex shrink-0 items-center px-[8px] py-[4px] font-sans text-[14px] font-semibold leading-[20px] text-[#111827] not-italic whitespace-nowrap"
                     style={{ fontFeatureSettings: "'liga' 0" }}
                   >
-                    {item}
+                    {item.label}
                   </a>
                 ))}
               </div>
