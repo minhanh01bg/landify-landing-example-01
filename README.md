@@ -1,36 +1,40 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Landify Landing Page (Example 1)
 
-## Getting Started
+Landing page theo thiết kế Landify, triển khai bằng Next.js App Router + Tailwind.
 
-First, run the development server:
+## Figma
+
+Thiết kế gốc (Figma):
+- [Figma file](https://www.figma.com/design/WwJenSqvGmmOt7w6NOIyNY/Landify---Landing-Page-UI-Kit-v2--Community-?node-id=0-1&t=R1OZW4t6t7yqK1ZZ-0)
+
+## Yêu cầu
+
+- Node.js 18+ (khuyến nghị 20+)
+- npm / pnpm / yarn
+
+## Chạy local
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Mở `http://localhost:3000` để xem trang.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Cấu trúc chính
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- `app/page.tsx`: compose layout theo breakpoint
+- `app/_sections/example01/Example01Desktop.tsx`: desktop layout
+- `app/_sections/example01/Example01Tablet.tsx`: tablet layout
+- `app/_sections/example01/Example01Mobile.tsx`: mobile layout (nếu có)
+- `app/_sections/example01/shared.tsx`: shared primitives
+- `app/_sections/example01/assets.ts`: map asset URLs
 
-## Learn More
+## Scripts
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```bash
+npm run dev     # chạy local
+npm run build   # build production
+npm run start   # chạy production
+npm run test    # vitest
+```
